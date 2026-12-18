@@ -1,0 +1,29 @@
+name: Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Install just and StyLua
+        uses: taiki-e/install-action@v2
+        with:
+          tool: just,stylua
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+
+      - name: Install Prettier CLI
+        run: npm install -g prettier
+
+      - name: Run lint
+        run: just lint
