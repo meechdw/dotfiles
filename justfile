@@ -10,3 +10,7 @@ sync:
 lint:
     stylua --check .
     prettier --check .
+
+format:
+    stylua .
+    prettier --write .

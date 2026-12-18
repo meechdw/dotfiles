@@ -43,3 +43,7 @@ source "$HOME/.cargo/env"
 source <(fzf --zsh)
 eval "$(zoxide init zsh)"
 eval "$(starship init zsh)"
+
+if [[ -z "$TMUX" && -t 0 && "$TERM_PROGRAM" == "ghostty" ]]; then
+  exec tmux new-session -A -s main
+fi
