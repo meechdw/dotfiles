@@ -9,7 +9,7 @@ truncation_length = 0
 format = "[$path](blue) "
 
 [git_branch]
-format = "[on](bright-black) [$branch]() "
+format = "[on](white) [$branch]() "
 symbol = ""
 
 [character]
