@@ -2,6 +2,7 @@ source $(brew --prefix)/opt/antidote/share/antidote/antidote.zsh
 antidote load
 
 export EDITOR="nvim"
+export ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=white"
 export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --highlight-line \
   --info=inline-right \
