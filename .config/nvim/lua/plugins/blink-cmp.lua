@@ -1,11 +1,9 @@
-require("blink.cmp").setup({
-  fuzzy = { implementation = "lua" },
-  keymap = {
-    preset = "super-tab",
-    ["<C-d>"] = { "show", "show_documentation", "hide_documentation" },
-  },
+local cmp = require("blink.cmp")
+
+cmp.build():pwait()
+
+cmp.setup({
   sources = {
-    default = { "lsp", "path", "buffer" },
     providers = {
       markdown = {
         name = "RenderMarkdown",
@@ -13,6 +11,4 @@ require("blink.cmp").setup({
       },
     },
   },
-  cmdline = { enabled = false },
-  signature = { enabled = false },
 })

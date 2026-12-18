@@ -1,0 +1,8 @@
+theme = TokyoNight Moon
+font-family = BlexMono Nerd Font
+font-size = 14
+font-style = Medium
+mouse-hide-while-typing = true
+cursor-style-blink = false
+keybind = super+k=text:\x0c
+command = /opt/homebrew/bin/tmux new-session -A -s main

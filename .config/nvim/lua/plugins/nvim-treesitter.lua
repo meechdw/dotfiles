@@ -1,3 +1,9 @@
+vim.api.nvim_create_autocmd("FileType", {
+  callback = function(args)
+    pcall(vim.treesitter.start, args.buf)
+  end,
+})
+
 require("nvim-treesitter").install({
   "bash",
   "c",
@@ -14,6 +20,7 @@ require("nvim-treesitter").install({
   "make",
   "markdown",
   "nix",
+  "ruby",
   "rust",
   "sql",
   "svelte",
@@ -24,13 +31,3 @@ require("nvim-treesitter").install({
   "yaml",
   "zig",
 })
-
-vim.api.nvim_create_autocmd("FileType", {
-  callback = function(args)
-    pcall(vim.treesitter.start, args.buf)
-  end,
-})
-
-vim.keymap.set("n", "<leader>tc", function()
-  print(vim.inspect(vim.treesitter.get_captures_at_cursor()))
-end, require("opts"))

@@ -19,4 +19,4 @@ vim.keymap.set("n", "<leader>n", function()
   end
 
   vim.cmd("bdelete " .. oil_buf)
-end, require("opts"))
+end)

@@ -1,52 +1,24 @@
 # dotfiles
 
-This repository contains my configuration files for macOS, managed with
-[nix-darwin](https://github.com/nix-darwin/nix-darwin) and
-[Home Manager](https://github.com/nix-community/home-manager).
+This repository contains my configuration files for macOS.
 
-## Bootstrap a New Machine
+## How to
 
-First, install the XCode Command Line Tools:
+On a fresh machine, first install Homebrew:
 
-```bash
-xcode-select --install
+```sh
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-Install Rosetta:
+Then install rustup:
 
-```bash
-softwareupdate --install-rosetta
+```sh
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
 
-Give full disk access to the terminal: `System Settings` >
-`Privacy & Security` > `Full Disk Access`.
+Run the following command to setup the environment for the first time, or to update it after making
+changes:
 
-If the system has not been rebooted since activation, reboot the system. Then,
-run the bootstrap script:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/meechdw/dotfiles/main/bootstrap.sh | bash
+```sh
+just sync
 ```
-
-Give full disk access to the [WezTerm](https://wezterm.org): `System Settings` >
-`Privacy & Security` > `Full Disk Access`.
-
-Manually configure the following settings:
-
-- Enable Night Shift: `System Settings` > `Displays` > `Night Shift`.
-- Disable hotkey for Spotlight: `System Settings` > `Keyboard` >
-  `Keyboard shortcuts` > `Spotlight`.
-
-Run the `Import Preferences & Data` command in
-[Raycast](https://www.raycast.com) to import
-[Raycast.rayconfig](./Raycast.rayconfig).
-
-Run the
-[Logitune](https://www.logitech.com/en-ca/video-collaboration/software/logi-tune-software.html)
-application installer:
-
-```bash
-open /opt/homebrew/Caskroom/logitune/<version>/LogiTuneInstaller.app
-```
-
-Lastly, reboot the machine.

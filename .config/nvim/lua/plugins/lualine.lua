@@ -10,8 +10,15 @@ local function get_lsp_status()
   )
 end
 
+local bg = "#1b1d2b"
+local theme = require("lualine.themes.tokyonight")
+
+theme.normal.c.bg = bg
+theme.inactive.c.bg = bg
+
 require("lualine").setup({
   options = {
+    theme = theme,
     component_separators = "",
     section_separators = "",
   },
