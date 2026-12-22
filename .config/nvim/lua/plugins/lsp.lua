@@ -5,7 +5,7 @@ local servers = {
   "html",
   "jsonls",
   "lua_ls",
-  "rust-analyzer",
+  "rust_analyzer",
   "taplo",
   "ts_ls",
   "yamlls",
