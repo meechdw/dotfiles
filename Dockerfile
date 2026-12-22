@@ -24,4 +24,4 @@ RUN curl --proto "=https" --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
 WORKDIR /projects
 
 ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
-CMD ["/home/linuxbrew/.linuxbrew/bin/zsh", "-lic", "tmux new-session -A -s projects"]
+CMD ["/home/linuxbrew/.linuxbrew/bin/zsh", "-lic", "tmux new-session -A -s default"]
