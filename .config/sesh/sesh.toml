@@ -1,0 +1,11 @@
+[frecency]
+list_command = '''zoxide query --list --score | awk '$2 != "/projects" && $2 !~ /^\/projects\//' '''
+
+[[source]]
+name = "projects"
+list_command = '''printf '['; sep=''; for d in /projects/*/; do
+  [ -d "$d" ] || continue
+  d=${d%/}
+  printf '%s{"name":"%s","path":"%s"}' "$sep" "$d" "$d"
+  sep=,
+done; printf ']\n' '''
