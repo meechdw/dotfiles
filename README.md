@@ -31,7 +31,7 @@ Build the image:
 just build
 ```
 
-Authenticate with Doppler:
+Login to Doppler:
 
 ```sh
 doppler login
