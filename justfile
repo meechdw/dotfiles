@@ -1,11 +1,14 @@
 default:
     just --list
 
+build:
+    docker build -t devbox .
+
 sync:
     #!/usr/bin/env zsh
     brew bundle
     stow -Rv -t ~ .
-    source ~/.zshrc
+    exec zsh
 
 lint:
     stylua --check .

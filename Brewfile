@@ -1,5 +1,8 @@
-cask "font-blex-mono-nerd-font"
-cask "ghostty"
+if OS.mac?
+  cask "font-blex-mono-nerd-font"
+  cask "ghostty"
+end
+
 brew "antidote"
 brew "fd"
 brew "fzf"
@@ -19,3 +22,6 @@ brew "tmux"
 brew "tree-sitter-cli"
 brew "yq"
 brew "zoxide"
+
+tap "anomalyco/tap", formula: "opencode-v2"
+brew "anomalyco/tap/opencode-v2", trusted: true

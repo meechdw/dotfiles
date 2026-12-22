@@ -22,3 +22,17 @@ changes:
 ```sh
 just sync
 ```
+
+### Development container
+
+To development in a Linux container, first build the image:
+
+```sh
+just build
+```
+
+Then, run the container interactively:
+
+```sh
+devbox
+```
