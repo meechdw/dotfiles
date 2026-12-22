@@ -4,6 +4,8 @@ This repository contains my configuration files.
 
 ## How to
 
+### Local machine
+
 On a fresh machine, first install Homebrew:
 
 ```sh
@@ -25,7 +27,7 @@ just sync
 
 ### Development container
 
-To development in a Linux container, first build the image:
+To develop in a Linux container, first build the image:
 
 ```sh
 just build
@@ -35,4 +37,10 @@ Then, run the container interactively:
 
 ```sh
 devbox
+```
+
+Use the same command to update the environment after making changes:
+
+```sh
+just sync
 ```

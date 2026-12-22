@@ -4,9 +4,6 @@ antidote load
 export EDITOR="nvim"
 export ZVM_VI_HIGHLIGHT_BACKGROUND="#2d3f76"
 export ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=white"
-export LANG=en_US.utf8
-export LC_ALL=en_US.utf8
-export TERM=xterm-256color
 
 export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --highlight-line \
@@ -40,7 +37,7 @@ HISTSIZE=9999
 setopt HIST_EXPIRE_DUPS_FIRST
 setopt EXTENDED_HISTORY
 
-alias devbox='docker run -it -v "$HOME/projects:/projects" devbox'
+alias devbox='docker run -it --restart unless-stopped --name devbox -v "$HOME/projects:/projects" devbox'
 alias cd="z"
 alias ls="ls -lah --color=auto"
 alias vim="nvim"
