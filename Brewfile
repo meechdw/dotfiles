@@ -4,6 +4,7 @@ if OS.mac?
 end
 
 brew "antidote"
+brew "doppler"
 brew "fd"
 brew "fzf"
 brew "gh"

@@ -4,15 +4,13 @@ This repository contains my configuration files.
 
 ## How to
 
-### Local machine
-
-On a fresh machine, first install Homebrew:
+Install Homebrew:
 
 ```sh
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-Then install rustup:
+Install rustup:
 
 ```sh
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
@@ -27,13 +25,19 @@ just sync
 
 ### Development container
 
-To develop in a Linux container, first build the image:
+Build the image:
 
 ```sh
 just build
 ```
 
-Then, run the container interactively:
+Authenticate with Doppler:
+
+```sh
+doppler login
+```
+
+Run the container interactively:
 
 ```sh
 devbox

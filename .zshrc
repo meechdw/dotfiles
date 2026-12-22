@@ -37,10 +37,13 @@ HISTSIZE=9999
 setopt HIST_EXPIRE_DUPS_FIRST
 setopt EXTENDED_HISTORY
 
-alias devbox='docker run -it --restart unless-stopped --name devbox -v "$HOME/projects:/projects" devbox'
 alias cd="z"
 alias ls="ls -lah --color=auto"
 alias vim="nvim"
+alias devbox='docker run -it --restart unless-stopped --name devbox \
+    -e DOPPLER_TOKEN="$(doppler configure get token --plain)" \
+    -v "$HOME/projects:/projects" \
+    devbox'
 
 source "$HOME/.cargo/env"
 source <(fzf --zsh)

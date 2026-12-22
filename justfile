@@ -6,6 +6,7 @@ build:
 
 sync:
     #!/usr/bin/env zsh
+    set -euo pipefail
     brew bundle
     stow -Rv -t ~ .
     exec zsh

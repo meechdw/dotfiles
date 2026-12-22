@@ -17,7 +17,7 @@ COPY --chmod=755 entrypoint.sh /usr/local/bin/entrypoint.sh
 
 USER $USERNAME
 
-RUN brew install zsh stow && brew cleanup
+RUN brew install zsh && brew cleanup
 
 RUN curl --proto "=https" --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
 
