@@ -1,6 +1,6 @@
 # dotfiles
 
-This repository contains my configuration files for macOS.
+This repository contains my configuration files.
 
 ## How to
 
