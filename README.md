@@ -25,16 +25,22 @@ just sync
 
 ### Development container
 
+Authenticate with GitHub:
+
+```sh
+gh auth login
+```
+
+Authenticate with Doppler:
+
+```sh
+doppler login
+```
+
 Build the image:
 
 ```sh
 just build
-```
-
-Login to Doppler:
-
-```sh
-doppler login
 ```
 
 Run the container interactively:
