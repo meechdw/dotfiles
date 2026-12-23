@@ -44,6 +44,7 @@ alias devbox='docker run -it --restart unless-stopped --name devbox \
     -e DOPPLER_TOKEN="$(doppler configure get token --plain)" \
     -e GH_TOKEN="$(gh auth token)" \
     -v "$HOME/projects:/projects" \
+    --network host \
     devbox'
 
 export PATH="$HOME/.local/bin:$PATH"
