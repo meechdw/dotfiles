@@ -46,6 +46,8 @@ alias devbox='docker run -it --restart unless-stopped --name devbox \
     -v "$HOME/projects:/projects" \
     devbox'
 
+export PATH="$HOME/.local/bin:$PATH"
+
 source "$HOME/.cargo/env"
 source <(fzf --zsh)
 eval "$(zoxide init zsh)"
