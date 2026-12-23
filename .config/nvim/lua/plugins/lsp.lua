@@ -6,7 +6,7 @@ local servers = {
   "jsonls",
   "lua_ls",
   "rust_analyzer",
-  "taplo",
+  "tombi",
   "ts_ls",
   "yamlls",
   "zls",
