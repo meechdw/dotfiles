@@ -1,3 +1,5 @@
+vim.filetype.add({ extension = { mdx = "mdx" } })
+
 require("conform").setup({
   formatters_by_ft = {
     css = { "prettierd" },
@@ -11,6 +13,7 @@ require("conform").setup({
     typescriptreact = { "prettierd" },
     lua = { "stylua" },
     markdown = { "prettierd" },
+    mdx = { "prettierd" },
     yaml = { "prettierd" },
   },
   format_on_save = {
