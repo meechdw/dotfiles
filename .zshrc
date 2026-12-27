@@ -45,6 +45,7 @@ alias devbox='docker run -it --restart unless-stopped --name devbox \
     -e GH_TOKEN="$(gh auth token)" \
     -v "$HOME/projects:/projects" \
     --network host \
+    --detach-keys="ctrl-x,ctrl-q" \
     devbox'
 
 export PATH="$HOME/.local/bin:$PATH"
